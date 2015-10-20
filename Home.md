@@ -1,2 +1,7 @@
-Welcome to the BBBlib wiki!
-Erster ;)
+# ReSyLib Documentation Wiki
+
+## First Meeting - 20.10.2015
+
+1. Name of project changed to ReSyLib
+2. Three namespaces: RSL, RSL_core, RSL_ext
+3. 
