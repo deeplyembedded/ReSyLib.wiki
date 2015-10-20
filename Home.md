@@ -1,4 +1,4 @@
-# ReSyLib Documentation Wiki
+# ReSyLib documentation Wiki
 
 ## First Meeting - 20.10.2015
 
