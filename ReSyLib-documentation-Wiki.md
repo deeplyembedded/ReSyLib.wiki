@@ -7,8 +7,8 @@
 3. First design draft:
 ![Diagramm](https://github.com/deeplyembedded/ReSyLib/blob/master/doc/diagrams/img/151020_RSL_ClassDiagram.jpg)
 [View full size](https://raw.githubusercontent.com/deeplyembedded/ReSyLib/master/doc/diagrams/img/151020_RSL_ClassDiagram.jpg)
-4. Example usage for switch:  
-`switch s(GPIOPIN.P9_12);   
-s.setActiveState(GPIOSTATE.HIGH);   
-s.isPressed(); // result is boolean   
+4. Example usage for switch:    
+`switch s(GPIOPIN.P9_12);    
+s.setActiveState(GPIOSTATE.HIGH);    
+s.isPressed(); // result is boolean    
 `
