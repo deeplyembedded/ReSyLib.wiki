@@ -4,4 +4,5 @@
 
 1. Name of project changed to ReSyLib
 2. Three namespaces: RSL, RSL_core, RSL_ext
-3. 
+3. First design draft:
+
