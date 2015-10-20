@@ -13,3 +13,11 @@ switch s(GPIOPIN.P9_12);
 s.setActiveState(GPIOSTATE.HIGH);
 s.isPressed(); // result is of type boolean
 ```
+5. TODO until next meeting: Each team writes interfaces for their modules.
+Rübe - Periphery, Sensor, Actor, Bus  
+Oliver, Viktor - GPIO, GPIO_Digital, GPIO_PWM  
+Duc, Marc - LED  
+Moritz, Yannis - Servo
+Easy, Jannik, Daniel - Switch  
+
+
