@@ -9,6 +9,6 @@
 [View full size](https://raw.githubusercontent.com/deeplyembedded/ReSyLib/master/doc/diagrams/img/151020_RSL_ClassDiagram.jpg)
 4. Example usage for switch:  
 `switch s(GPIOPIN.P9_12);  
-s.setActiveState(GPIOSTATE.HIGH);
-s.isPressed(); // result is boolean
+s.setActiveState(GPIOSTATE.HIGH);  
+s.isPressed(); // result is boolean  
 `
