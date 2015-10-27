@@ -1,4 +1,4 @@
-# Meetings
+# Meeting protocols
 
 ## Second Meeting - 27.10.2015
 1. Design draft improved:
