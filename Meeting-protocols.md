@@ -9,7 +9,7 @@
 ![Diagramm](https://github.com/deeplyembedded/ReSyLib/blob/master/doc/diagrams/img/151027_RSL_ClassDiagramWithMethods.jpg)
 
   [View full size](https://raw.githubusercontent.com/deeplyembedded/ReSyLib/master/doc/diagrams/img/151027_RSL_ClassDiagramWithMethods.jpg)
-3. Design decisions: The Periphery class manages all currently allocated GPIO-ressources used by it's instance. Upon call of the Periphery class destructor, all bound ressources are freed.
+3. Design decisions: The Periphery class manages all currently allocated GPIO-resources used by it's instance. Upon call of the Periphery class destructor, all bound resources are freed.
 4. General decision: The project currently does not address low end non-OS microprocessors, such as Atmega family. It aims at Linux powered single-board computers like BeagleBone Black, Raspberry Pi or Odroid C1.
 5. General decision: Performance/Memory optimizations will be performed when all functionality is incorporated.
 
