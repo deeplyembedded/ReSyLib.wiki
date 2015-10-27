@@ -1,1 +1,0 @@
-Hier die Infos zum HAL
