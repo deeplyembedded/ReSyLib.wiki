@@ -1,3 +1,3 @@
-Welcome to the ReSyLib documentation Wiki!
+# Welcome to the ReSyLib documentation Wiki!
 
-# [Meeting Protocols](https://github.com/deeplyembedded/ReSyLib/wiki/Meeting-protocols)
+## [Meeting Protocols](https://github.com/deeplyembedded/ReSyLib/wiki/Meeting-protocols)
