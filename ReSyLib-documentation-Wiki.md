@@ -1,5 +1,17 @@
 # Meetings
 
+## Second Meeting - 27.10.2015
+1. Design draft improved:
+  ![Diagramm](https://github.com/deeplyembedded/ReSyLib/blob/master/doc/diagrams/img/151027_RSL_ClassDiagram.jpg)
+
+  [View full size](https://raw.githubusercontent.com/deeplyembedded/ReSyLib/master/doc/diagrams/img/151027_RSL_ClassDiagram.jpg)
+2. Specified interfaces for most classes:
+![Diagramm](https://github.com/deeplyembedded/ReSyLib/blob/master/doc/diagrams/img/151027_RSL_ClassDiagramWithMethods.jpg)
+
+  [View full size](https://raw.githubusercontent.com/deeplyembedded/ReSyLib/master/doc/diagrams/img/151027_RSL_ClassDiagramWithMethods.jpg)
+3. Decision: The project currently does not address low end non-OS microprocessors, such as Atmega family. It aims at Linux powered single-board computers like BeagleBone Black, Raspberry Pi or Odroid C1.
+4. Performance/Memory optimizations will be performed when all functionality is incorporated.
+
 ## First Meeting - 20.10.2015
 
 1. Name of project changed to ReSyLib
