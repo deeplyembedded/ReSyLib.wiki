@@ -1,5 +1,11 @@
 # Meeting protocols
 
+## Third Meeting - 03.11.2015
+1. Directories named by namespaces will be removed from the repository, directories named by usage (e. g. "periphery\sensors\switch.cpp") will be used instead.
+2. First implementations will be merged to master branch.
+3. When the first prototype is up and running, the draft for GPIO resource usage will be rethinked to allow for easier testing, using dependency injection.
+4. TODO for next time: Have all implentations for current interfaces finished, plus a simple test application.
+
 ## Second Meeting - 27.10.2015
 1. Design draft improved:
   ![Diagramm](https://github.com/deeplyembedded/ReSyLib/blob/master/doc/diagrams/img/151027_RSL_ClassDiagram.jpg)
